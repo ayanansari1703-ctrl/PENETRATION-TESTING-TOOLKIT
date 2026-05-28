@@ -1,0 +1,31 @@
+{
+    "domain": "example.com",
+    "ip": "172.66.147.243",
+    "reverse_dns": "No reverse DNS",
+    "records": {
+        "A": [
+            "172.66.147.243",
+            "104.20.23.154"
+        ],
+        "AAAA": [
+            "2606:4700:9b05:72db:f278:0:ef6b:ff98"
+        ],
+        "MX": [
+            "0 ."
+        ],
+        "NS": [
+            "elliott.ns.cloudflare.com.",
+            "hera.ns.cloudflare.com."
+        ],
+        "TXT": [
+            "\"_k2n1y4vw3qtb4skdx9e7dxt97qrmmq9\"",
+            "\"v=spf1 -all\""
+        ],
+        "CNAME": [],
+        "SOA": [
+            "elliott.ns.cloudflare.com. dns.cloudflare.com. 2403488901 10000 2400 604800 1800"
+        ]
+    },
+    "total_records": 9,
+    "scan_time": "2026-05-28 22:56:01"
+}

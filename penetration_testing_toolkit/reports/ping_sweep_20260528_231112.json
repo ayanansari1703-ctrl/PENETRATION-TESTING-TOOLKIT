@@ -1,0 +1,14 @@
+{
+    "target": "127.0.0.1",
+    "active_hosts": [
+        {
+            "ip": "127.0.0.1",
+            "active": true,
+            "response_time": 1.0,
+            "hostname": "AyanAnsari"
+        }
+    ],
+    "total_probed": 1,
+    "duration": 0.022876,
+    "scan_time": "2026-05-28 23:11:12"
+}

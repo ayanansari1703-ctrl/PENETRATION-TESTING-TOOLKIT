@@ -1,0 +1,7 @@
+{
+    "target": "192.168.1.0/24",
+    "active_hosts": [],
+    "total_probed": 254,
+    "duration": 5.89243,
+    "scan_time": "2026-05-28 23:10:41"
+}

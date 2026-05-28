@@ -1,0 +1,27 @@
+{
+    "target": "scanme.nmap.org",
+    "ip": "45.33.32.156",
+    "open_ports": [
+        {
+            "port": 21,
+            "status": "open",
+            "service": "FTP",
+            "banner": ""
+        },
+        {
+            "port": 22,
+            "status": "open",
+            "service": "SSH",
+            "banner": ""
+        },
+        {
+            "port": 80,
+            "status": "open",
+            "service": "HTTP",
+            "banner": "HTTP/1.1 200 OK\r\nDate: Thu, 28 May 2026 17:04:41 GMT\r\nServer: Apache/2.4.7 (Ubun"
+        }
+    ],
+    "total_scanned": 30,
+    "duration": 1.03648,
+    "scan_time": "2026-05-28 22:34:40"
+}

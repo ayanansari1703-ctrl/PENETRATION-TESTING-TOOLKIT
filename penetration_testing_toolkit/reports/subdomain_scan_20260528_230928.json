@@ -1,0 +1,13 @@
+{
+    "domain": "example.com",
+    "found": [
+        {
+            "subdomain": "www.example.com",
+            "ip": "172.66.147.243",
+            "active": true
+        }
+    ],
+    "total_probed": 92,
+    "duration": 0.573638,
+    "scan_time": "2026-05-28 23:09:28"
+}

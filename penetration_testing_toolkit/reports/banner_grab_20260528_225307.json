@@ -1,0 +1,74 @@
+{
+    "target": "scanme.nmap.org",
+    "ip": "45.33.32.156",
+    "results": [
+        {
+            "port": 21,
+            "banner": "",
+            "status": "open",
+            "service_hint": "Unknown Service"
+        },
+        {
+            "port": 22,
+            "banner": "SSH-2.0-OpenSSH_6.6.1p1 Ubuntu-2ubuntu2.13",
+            "status": "open",
+            "service_hint": "SSH Server"
+        },
+        {
+            "port": 23,
+            "banner": "",
+            "status": "timeout",
+            "service_hint": ""
+        },
+        {
+            "port": 25,
+            "banner": "",
+            "status": "timeout",
+            "service_hint": ""
+        },
+        {
+            "port": 80,
+            "banner": "HTTP/1.1 200 OK\r\nDate: Thu, 28 May 2026 17:22:49 GMT\r\nServer: Apache/2.4.7 (Ubuntu)\r\nAccept-Ranges: bytes\r\nVary: Accept-Encoding\r\nConnection: close\r\nContent-Type: text/html",
+            "status": "open",
+            "service_hint": "HTTP/Web Server"
+        },
+        {
+            "port": 110,
+            "banner": "",
+            "status": "timeout",
+            "service_hint": ""
+        },
+        {
+            "port": 143,
+            "banner": "",
+            "status": "timeout",
+            "service_hint": ""
+        },
+        {
+            "port": 443,
+            "banner": "",
+            "status": "timeout",
+            "service_hint": ""
+        },
+        {
+            "port": 3306,
+            "banner": "",
+            "status": "timeout",
+            "service_hint": ""
+        },
+        {
+            "port": 8080,
+            "banner": "",
+            "status": "timeout",
+            "service_hint": ""
+        },
+        {
+            "port": 8443,
+            "banner": "",
+            "status": "timeout",
+            "service_hint": ""
+        }
+    ],
+    "banners_grabbed": 2,
+    "scan_time": "2026-05-28 22:52:41"
+}
